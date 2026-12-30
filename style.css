@@ -1,0 +1,119 @@
+body
+  {
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Outfit', sans-serif;
+  }
+
+  .card
+  {
+    width: 300px;
+    padding: 24px;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 15px;
+  }
+      
+
+.nft-image
+{
+  width: 100%;
+  border-radius: 8px;
+}
+
+.nft-title
+{
+  color: hsl(0, 0%, 100%);
+  font-size: 22px;
+  margin-top: 16px;
+  margin-bottom: 8px;
+}
+
+.nft-description
+{
+  color: hsl(215, 51%, 70%);
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.nft-details
+{
+  display: flex;
+  justify-content: space-between;
+  color: hsl(215, 51%, 70%);
+  font-size: 16px;
+}
+
+
+.nft-price
+{
+  color: hsl(178, 100%, 50%);
+}
+
+.nft-time
+{
+  color: hsl(215, 51%, 70%);
+}
+
+
+.nft-icon
+{
+  width: 16px;
+  margin-right: 8px;
+}
+
+.creator
+{
+  display: flex;
+  align-items: center;
+}
+
+.creator-avatar
+{
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid white;
+  margin-right: 10px;
+}
+
+.nft-title:hover
+{
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
+
+.creator-name:hover
+{
+  color: hsl(178, 100%, 50%);
+  cursor: pointer;
+}
+
+.image-container
+{
+  position: relative;
+  overflow: hidden;
+}
+
+
+.image-overlay
+{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsla(178, 100%, 50%, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.image-container:hover .image-overlay
+{
+  opacity: 1;
+}
